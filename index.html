@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MIND//MACHINE — an interactive exploration of neuroscience, artificial intelligence, and brain-computer interfaces.">
+  <title>MIND//MACHINE — The Human Neural Interface</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Mind Machine home"><span class="brand-mark">M<span>//</span>M</span><span class="brand-name">MIND<span>//</span>MACHINE</span></a>
+    <div class="top-status"><span class="status-dot"></span> INTERFACE ONLINE <span class="status-divider">/</span> EDUCATIONAL SIMULATION</div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#lab">THE LAB</a><a href="#comparison">HUMAN / AI</a><a href="#ethics">ETHICS</a><a href="#future">FUTURES</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> NEUROSCIENCE × ARTIFICIAL INTELLIGENCE</div>
+        <h1>Where the<br>mind meets the<br><span class="pink-gradient">machine.</span></h1>
+        <p class="hero-lede">An interactive research-style experience exploring brain-computer interfaces, artificial intelligence, and the future of human cognition.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#lab">ENTER THE INTERFACE <span>↗</span></a><a class="text-link" href="#about">EXPLORE THE QUESTION ↓</a></div>
+        <div class="hero-meta"><div><strong>05</strong><span>INTERACTIVE MODULES</span></div><div><strong>01</strong><span>HUMAN QUESTION</span></div><div><strong>∞</strong><span>POSSIBLE FUTURES</span></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+        <div class="brain-wrap">
+          <div class="brain-halo"></div>
+          <svg class="brain-svg" viewBox="0 0 460 390" role="img" aria-label="Stylized pink brain illustration">
+            <defs>
+              <linearGradient id="brainFill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd2e8"/><stop offset=".45" stop-color="#f47bb9"/><stop offset="1" stop-color="#a52d82"/></linearGradient>
+              <filter id="glow"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            </defs>
+            <path d="M228 74 C193 35 134 51 124 94 C80 87 53 124 69 161 C34 190 55 238 89 246 C82 291 125 321 163 301 C184 338 219 322 229 294 C242 327 285 334 303 300 C346 315 381 281 366 245 C407 222 394 173 365 159 C382 113 344 80 306 91 C286 48 247 43 228 74Z" fill="url(#brainFill)" stroke="#ffb9dc" stroke-width="4" filter="url(#glow)"/>
+            <path d="M228 77 C213 112 237 132 221 160 C204 188 230 206 218 235 C208 258 224 277 229 294" fill="none" stroke="#76215e" stroke-width="5" stroke-linecap="round"/>
+            <g fill="none" stroke="#8f286d" stroke-width="5" stroke-linecap="round">
+              <path d="M126 99 C155 88 173 109 164 133 C153 156 178 168 198 155"/>
+              <path d="M78 164 C113 144 139 163 131 187 C122 212 150 228 178 214"/>
+              <path d="M96 249 C124 225 153 241 151 264 C149 283 169 296 188 286"/>
+              <path d="M302 98 C278 112 282 137 305 146 C328 155 328 178 310 190"/>
+              <path d="M365 164 C336 151 312 169 322 194 C333 218 309 231 283 218"/>
+              <path d="M359 247 C334 226 305 241 309 267 C312 286 292 297 273 286"/>
+              <path d="M176 67 C186 92 207 91 215 111"/>
+              <path d="M268 65 C250 89 258 107 280 117"/>
+            </g>
+            <g fill="#fff0f8" filter="url(#glow)"><circle cx="126" cy="99" r="5"/><circle cx="78" cy="164" r="4"/><circle cx="359" cy="247" r="5"/><circle cx="305" cy="146" r="4"/><circle cx="229" cy="294" r="4"/></g>
+          </svg>
+          <div class="brain-label label-top"><span>NEURAL ACTIVITY</span><b>● LIVE MODEL</b></div>
+          <div class="brain-label label-bottom"><span>COGNITIVE SIGNAL</span><b>0.982 / SIMULATED</b></div>
+        </div>
+        <div class="floating-chip chip-one"><span class="chip-icon">⌁</span><span>NEURAL NETWORK<small>CONNECTED</small></span></div>
+        <div class="floating-chip chip-two"><span class="chip-icon">✳</span><span>BCI INTERFACE<small>READY TO EXPLORE</small></span></div>
+        <div class="visual-caption">FIG 01. BIOLOGICAL + COMPUTATIONAL SYSTEMS</div>
+      </div>
+    </section>
+
+    <section class="intro-strip" id="about">
+      <div class="section-shell intro-grid"><div class="eyebrow">THE CENTRAL QUESTION</div><p>When technology can interpret signals from the brain, <em>where does the human end and the machine begin?</em></p><div class="intro-note">This experience uses simplified explanations and clearly labeled simulations to make emerging neurotechnology easier to explore.</div></div>
+    </section>
+
+    <section class="dashboard section-shell" id="lab">
+      <div class="section-heading"><div><div class="eyebrow">01 / THE INTERFACE</div><h2>Research <span class="pink-text">control panel.</span></h2></div><p>Select a module to investigate how biological signals, machine learning, and human choices intersect.</p></div>
+      <div class="module-grid">
+        <article class="module-card module-featured">
+          <div class="card-top"><span class="module-number">MODULE 01</span><span class="tag tag-live">INTERACTIVE LAB</span></div>
+          <div class="card-icon brain-icon">⌁</div><h3>Think-to-command</h3><p>Explore a simplified brain-computer interface. Choose an imagined movement and watch a simulated signal become a computer command.</p>
+          <div class="mini-wave"><canvas id="miniWave" aria-label="Animated simulated neural signal"></canvas></div>
+          <button class="card-link" data-go="bci">OPEN BCI EXPERIMENT <span>↗</span></button>
+        </article>
+        <article class="module-card">
+          <div class="card-top"><span class="module-number">MODULE 02</span><span class="tag">COMPARISON</span></div>
+          <div class="card-icon">◈</div><h3>Human / machine</h3><p>Compare strengths, limitations, and different ways humans and AI process information.</p>
+          <div class="card-stat"><strong>2</strong><span>FORMS OF INTELLIGENCE<br>DIFFERENT, NOT IDENTICAL</span></div>
+          <button class="card-link" data-go="comparison">COMPARE SYSTEMS <span>↗</span></button>
+        </article>
+        <article class="module-card">
+          <div class="card-top"><span class="module-number">MODULE 03</span><span class="tag">DECISION LAB</span></div>
+          <div class="card-icon">◇</div><h3>The ethics of access</h3><p>Consider neural privacy, consent, autonomy, and who should control brain-derived data.</p>
+          <div class="card-stat"><strong>01</strong><span>YOU ARE THE<br>DECISION-MAKER</span></div>
+          <button class="card-link" data-go="ethics">ENTER ETHICS LAB <span>↗</span></button>
+        </article>
+        <article class="module-card">
+          <div class="card-top"><span class="module-number">MODULE 04</span><span class="tag">FUTURE STUDIES</span></div>
+          <div class="card-icon">✳</div><h3>Possible futures</h3><p>Explore scenarios for assistive technology, cognitive enhancement, and human-machine collaboration.</p>
+          <div class="card-stat"><strong>2045<span>+</span></strong><span>SCENARIOS, NOT<br>PREDICTIONS</span></div>
+          <button class="card-link" data-go="future">VIEW SCENARIOS <span>↗</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="experiment section-shell" id="bci">
+      <div class="section-heading"><div><div class="eyebrow">02 / BRAIN-COMPUTER INTERFACE</div><h2>The <span class="pink-text">signal lab.</span></h2></div><p>A BCI can translate patterns in brain activity into commands for an external device. Try this educational simulation.</p></div>
+      <div class="lab-panel">
+        <div class="lab-header"><div><span class="status-dot"></span> SIMULATION ENVIRONMENT <span class="mono-muted">/ NOT A REAL BRAIN RECORDING</span></div><span class="lab-id">BCI-001</span></div>
+        <div class="lab-content">
+          <div class="lab-controls">
+            <div class="eyebrow">STEP 01 / SELECT AN INTENTION</div><h3>What would you like the cursor to do?</h3>
+            <p class="small-copy">In some BCI research, systems are trained to recognize patterns associated with imagined movement. This demo uses invented data to illustrate the concept.</p>
+            <div class="choice-stack" role="group" aria-label="Choose imagined movement">
+              <button class="intent-choice active" data-intent="right"><span class="choice-symbol">→</span><span><b>Imagine moving right</b><small>Motor imagery: right-hand movement</small></span><span class="radio-dot"></span></button>
+              <button class="intent-choice" data-intent="left"><span class="choice-symbol">←</span><span><b>Imagine moving left</b><small>Motor imagery: left-hand movement</small></span><span class="radio-dot"></span></button>
+              <button class="intent-choice" data-intent="rest"><span class="choice-symbol">○</span><span><b>Rest / no movement</b><small>Baseline comparison state</small></span><span class="radio-dot"></span></button>
+            </div>
+            <button class="button button-primary run-button" id="runBCI">RUN SIMULATION <span>↗</span></button>
+          </div>
+          <div class="lab-output">
+            <div class="output-top"><span class="eyebrow">STEP 02 / MODEL OUTPUT</span><span class="tag tag-live">SYNTHETIC DATA</span></div>
+            <div class="signal-box"><div class="signal-label"><span>ILLUSTRATIVE SIGNAL TRACE</span><span id="signalState">AWAITING INPUT</span></div><canvas id="signalCanvas" aria-label="Illustrative neural signal waveform"></canvas><div class="signal-axis"><span>0 ms</span><span>250 ms</span><span>500 ms</span><span>750 ms</span><span>1000 ms</span></div></div>
+            <div class="decode-box"><div><span class="eyebrow">CLASSIFIER INTERPRETATION</span><strong id="decodedIntent">—</strong></div><div class="confidence"><span id="confidenceValue">0%</span><small>SIMULATED CONFIDENCE</small></div></div>
+            <div class="progress-track"><div id="confidenceBar"></div></div>
+            <div class="cursor-stage"><div class="cursor-caption">STEP 03 / COMPUTER RESPONSE</div><div class="cursor-screen"><div class="screen-grid"></div><div class="target-ring"></div><div class="cursor" id="cursor">✦</div><span class="screen-label">TARGET FIELD</span></div><p id="bciMessage" class="result-message">Select an intention and run the simulation to see a possible computer response.</p></div>
+          </div>
+        </div>
+        <div class="lab-footnote"><span>ⓘ</span> Real BCIs require sensors, signal processing, calibration, and validation. This browser activity does not measure your brain or demonstrate clinical accuracy.</div>
+      </div>
+    </section>
+
+    <section class="comparison-section section-shell" id="comparison">
+      <div class="section-heading"><div><div class="eyebrow">03 / TWO FORMS OF INTELLIGENCE</div><h2>Human mind. <span class="pink-text">Machine model.</span></h2></div><p>Artificial intelligence can perform remarkable tasks, but intelligence is not one single ability. Compare different strengths without treating either system as a perfect substitute for the other.</p></div>
+      <div class="compare-panel">
+        <div class="compare-head"><div class="compare-title"><span class="compare-orb human-orb">H</span><div><b>HUMAN COGNITION</b><small>Biological, embodied, lived experience</small></div></div><div class="versus">VS</div><div class="compare-title right"><span class="compare-orb ai-orb">AI</span><div><b>ARTIFICIAL INTELLIGENCE</b><small>Computational, trained, task-dependent</small></div></div></div>
+        <div class="comparison-rows">
+          <div class="compare-row"><span class="human-value">Context, emotion, lived experience</span><div class="trait"><b>Understanding context</b><div class="trait-line"><i style="width:88%"></i><i style="width:66%"></i></div></div><span class="ai-value">Pattern-based context inference</span></div>
+          <div class="compare-row"><span class="human-value">Flexible but limited by attention</span><div class="trait"><b>Learning and adaptation</b><div class="trait-line"><i style="width:82%"></i><i style="width:84%"></i></div></div><span class="ai-value">Fast within trained task domains</span></div>
+          <div class="compare-row"><span class="human-value">Subjective experience and agency</span><div class="trait"><b>Conscious experience</b><div class="trait-line"><i style="width:95%"></i><i class="unknown-bar" style="width:8%"></i></div></div><span class="ai-value">No established evidence of subjective experience</span></div>
+          <div class="compare-row"><span class="human-value">Limited speed and working memory</span><div class="trait"><b>Large-scale computation</b><div class="trait-line"><i style="width:30%"></i><i style="width:96%"></i></div></div><span class="ai-value">High-speed processing at scale</span></div>
+        </div>
+        <p class="chart-note">Conceptual illustration only — bars are not measured scientific scores. AI capabilities vary by system and task; human abilities vary across individuals and contexts.</p>
+      </div>
+      <div class="reflection-callout"><span class="callout-symbol">✳</span><p><b>The important question is not simply which is smarter.</b><br>It is how different forms of intelligence might work together, and what values should guide that collaboration.</p></div>
+    </section>
+
+    <section class="ethics-section section-shell" id="ethics">
+      <div class="section-heading"><div><div class="eyebrow">04 / ETHICS + AUTONOMY</div><h2>Who owns your <span class="pink-text">thoughts?</span></h2></div><p>Neural technologies raise questions that cannot be answered by engineering alone. Consider a scenario and make your own decision.</p></div>
+      <div class="ethics-panel">
+        <div class="scenario-index"><span>SCENARIO 01</span><span>NEURAL DATA & PRIVACY</span></div>
+        <h3>A device can detect patterns in your brain activity to help you communicate. The company offers a free upgrade in exchange for using anonymized neural data to improve its system.</h3>
+        <p class="small-copy">Even if data is described as anonymous, neural information may be sensitive. Consent, data security, and future uses matter.</p>
+        <div class="ethics-options" id="ethicsOptions">
+          <button class="ethics-option" data-answer="share"><span class="option-letter">A</span><span><b>Agree to share</b><small>The potential public benefit is worth considering.</small></span><span class="option-arrow">↗</span></button>
+          <button class="ethics-option" data-answer="decline"><span class="option-letter">B</span><span><b>Decline the offer</b><small>Neural data should remain private by default.</small></span><span class="option-arrow">↗</span></button>
+          <button class="ethics-option" data-answer="conditions"><span class="option-letter">C</span><span><b>Agree only with conditions</b><small>Require clear consent, limits, deletion, and independent oversight.</small></span><span class="option-arrow">↗</span></button>
+        </div>
+        <div class="ethics-feedback" id="ethicsFeedback" aria-live="polite"><span>YOUR DECISION MATTERS</span><p>Choose an option to reveal questions that could shape your decision. There is no single correct answer.</p></div>
+        <button class="reset-link" id="resetEthics">↺ RESET SCENARIO</button>
+      </div>
+      <div class="ethics-principles"><div><b>01</b><span>INFORMED CONSENT</span></div><div><b>02</b><span>NEURAL PRIVACY</span></div><div><b>03</b><span>HUMAN AUTONOMY</span></div><div><b>04</b><span>FAIR ACCESS</span></div></div>
+    </section>
+
+    <section class="future-section section-shell" id="future">
+      <div class="section-heading"><div><div class="eyebrow">05 / SPECULATIVE FUTURES</div><h2>What could we <span class="pink-text">become?</span></h2></div><p>These scenarios are prompts for discussion, not predictions. Explore how different design choices could shape human-machine relationships.</p></div>
+      <div class="future-grid">
+        <article class="future-card"><div class="future-number">FUTURE A / ASSISTIVE</div><div class="future-art art-assist">✧</div><h3>Restoring connection</h3><p>BCIs may help some people with paralysis or communication disabilities interact with computers and assistive devices.</p><button class="future-more" data-future="assist">EXPLORE IMPLICATIONS ↗</button><div class="future-detail" id="detail-assist">Potential benefit: greater communication and independence. Questions: who can access the technology, how reliable is it, and who provides long-term support?</div></article>
+        <article class="future-card"><div class="future-number">FUTURE B / AUGMENTATION</div><div class="future-art art-augment">⌁</div><h3>Expanding capability</h3><p>Future interfaces might support new ways to interact with digital information or external tools.</p><button class="future-more" data-future="augment">EXPLORE IMPLICATIONS ↗</button><div class="future-detail" id="detail-augment">Potential benefit: new forms of interaction. Questions: would enhancement be optional, safe, equitable, and free from pressure to compete?</div></article>
+        <article class="future-card"><div class="future-number">FUTURE C / GOVERNANCE</div><div class="future-art art-govern">◎</div><h3>Protecting the self</h3><p>As neural data becomes more useful, societies may need stronger rules for privacy, consent, and autonomy.</p><button class="future-more" data-future="govern">EXPLORE IMPLICATIONS ↗</button><div class="future-detail" id="detail-govern">Potential benefit: public trust and accountability. Questions: who sets the rules, who audits systems, and what rights should people have over neural data?</div></article>
+      </div>
+    </section>
+
+    <section class="closing section-shell">
+      <div class="closing-orb">M<span>//</span>M</div><div class="eyebrow">THE HUMAN QUESTION</div><h2>Technology may extend<br>what we can do.<br><span class="pink-gradient">What should it never decide for us?</span></h2><p>Neurotechnology is not only a story about machines becoming more capable. It is also a story about the people who design, use, govern, and live with them.</p>
+      <a class="button button-primary" href="#home">RETURN TO THE INTERFACE ↑</a>
+    </section>
+  </main>
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">M<span>//</span>M</span><span class="brand-name">MIND<span>//</span>MACHINE</span></a><span>AN EDUCATIONAL HUMAN-TECHNOLOGY ARTIFACT</span><span>BUILT TO QUESTION THE FUTURE.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
